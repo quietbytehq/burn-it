@@ -14,6 +14,8 @@ Burn It! is a small, friendly USB image writer. Pick an ISO, pick a USB drive, c
 
 ## Download
 
+**User guide:** [Burn-It-User-Guide-v0.1.0.pdf](Burn-It-User-Guide-v0.1.0.pdf) — a short, illustrated walkthrough of picking an ISO, choosing a drive and burning it.
+
 Get the latest installer from [Releases](../../releases):
 
 | System | File |
@@ -28,6 +30,12 @@ On Linux, Burn It! never runs as root: all disk work goes through the system's U
 
 ### Linux requirements
 Installed automatically with the package: `udisks2`, `dosfstools`, `wimtools`/`wimlib-utils`. Opening Windows ISOs needs the kernel's `udf` file system (standard on desktop distros).
+
+## Screenshots
+
+| Main window — Linux ISO | Windows ISO selected | Advanced options |
+|---|---|---|
+| ![Main window with a Linux ISO chosen](docs/screenshots/01-main-linux-iso.png) | ![A Windows ISO chosen, with the split-install note](docs/screenshots/02-windows-iso.png) | ![Advanced options: write-mode override](docs/screenshots/03-advanced-options.png) |
 
 ## How it works
 
